@@ -4,7 +4,6 @@ A project exploring over 32,000 Spotify songs using only pure Python (no Pandas 
 
 I built this project to practice core Python data structures—lists, tuples, sets, and dictionaries—along with basic descriptive statistics on a real-world dataset.
 
----
 
 ## About the Data
 
@@ -12,7 +11,6 @@ I built this project to practice core Python data structures—lists, tuples, se
 - **Rows:** 32,833 tracks
 - **Key Columns used:** `track_name`, `track_artist`, `playlist_genre`, `track_popularity`
 
----
 
 ## What I Practiced
 
@@ -22,7 +20,6 @@ I built this project to practice core Python data structures—lists, tuples, se
 4. **Sets:** Calculated unique artists and compared playlist genres against my personal music taste using set operations (`intersection`, `difference`).
 5. **Dictionaries:** Built a custom frequency counter using `.get()` to count track frequencies across genres.
 
----
 
 ## Interesting Findings
 
@@ -38,7 +35,6 @@ I built this project to practice core Python data structures—lists, tuples, se
 - **Genre Coverage:**
   - Comparing dataset genres with `{'pop', 'classical', 'jazz'}`, only `pop` was present. Classical and jazz are entirely missing from these playlists.
 
----
 
 ## How to Run
 
