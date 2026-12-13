@@ -38,13 +38,11 @@ I built this project to practice core Python data structures—lists, tuples, se
 
 ## How to Run
 
-1. Clone the repository:
+Clone the repository:
 ```bash
    git clone https://github.com/negar-code/spotify-analysis.git
    cd spotify-analysis
-2. Run the analysis script:
-```bash
-   python main.py
+
    
 
    
