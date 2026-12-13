@@ -43,3 +43,9 @@ I built this project to practice core Python data structures—lists, tuples, se
    git clone https://github.com/negar-code/spotify-analysis.git
    cd spotify-analysis
    
+2. Run the analysis script:
+```bash
+   python main.py
+   
+
+   
